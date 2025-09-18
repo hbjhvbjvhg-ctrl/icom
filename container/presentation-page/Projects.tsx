@@ -18,7 +18,7 @@ const telecomProjects = [
   {
     id: 2,
     title: "SD‑WAN for Multi‑site Enterprise",
-    src: require("@/public/project2.webp").default,
+    src: project2,
     href: "/case/",
     links: [
       { id: 1, title: "SD‑WAN", href: "/services" },
@@ -29,7 +29,7 @@ const telecomProjects = [
   {
     id: 3,
     title: "5G Private Network Pilot",
-    src: require("@/public/project3.webp").default,
+    src: project3,
     href: "/case/",
     links: [
       { id: 1, title: "5G", href: "/services" },
@@ -40,7 +40,7 @@ const telecomProjects = [
   {
     id: 4,
     title: "Cloud PBX & Contact Center",
-    src: require("@/public/project4.webp").default,
+    src: project4,
     href: "/case/",
     links: [
       { id: 1, title: "VoIP", href: "/services" },
@@ -51,7 +51,7 @@ const telecomProjects = [
   {
     id: 5,
     title: "SOC‑as‑a‑Service for Telco",
-    src: require("@/public/project5.webp").default,
+    src: project5,
     href: "/case/",
     links: [
       { id: 1, title: "SOC", href: "/services" },
@@ -62,7 +62,7 @@ const telecomProjects = [
   {
     id: 6,
     title: "Contact Center Rollout (250 seats)",
-    src: require("@/public/project6.webp").default,
+    src: project6,
     href: "/case/",
     links: [
       { id: 1, title: "IVR", href: "/services" },
