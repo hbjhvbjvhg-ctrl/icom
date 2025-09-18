@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Team1, logo } from "@/public";
+import { Team1 } from "@/public";
 import { Marquee } from "@/components";
 
 export default function Team() {
