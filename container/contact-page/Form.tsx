@@ -1,8 +1,12 @@
 "use client";
 import Link from "next/link";
+import { useState } from "react";
 import { RoundButton } from "@/components";
 
 export default function Form() {
+  const [requestType, setRequestType] = useState("");
+  const [otherDetails, setOtherDetails] = useState("");
+
   return (
     <section className="w-full max-w-3xl mx-auto bg-gradient-to-br from-white/90 to-gray-50/80 backdrop-blur-xl shadow-[0_10px_40px_rgba(0,0,0,0.15)] rounded-3xl p-10 border border-gray-200">
       {/* Title */}
@@ -34,6 +38,39 @@ export default function Form() {
             className="w-full border border-gray-300 rounded-xl px-4 py-3 text-gray-800 focus:ring-4 focus:ring-primary/50 focus:outline-none shadow-sm hover:shadow-md transition-all"
           />
         </div>
+
+        {/* Type de demande */}
+        <div>
+          <label className="block text-sm font-semibold text-gray-700 mb-2">
+            Type de demande <span className="text-red-500">*</span>
+          </label>
+          <select
+            value={requestType}
+            onChange={(e) => setRequestType(e.target.value)}
+            className="w-full border border-gray-300 rounded-xl px-4 py-3 text-gray-800 focus:ring-4 focus:ring-primary/50 focus:outline-none shadow-sm hover:shadow-md transition-all"
+          >
+            <option value="">Sélectionner...</option>
+            <option value="installation">Installation</option>
+            <option value="maintenance">Maintenance</option>
+            <option value="autres">Autres demande</option>
+          </select>
+        </div>
+
+        {/* Dynamic Autres demande textarea */}
+        {requestType === "autres" && (
+          <div>
+            <label className="block text-sm font-semibold text-gray-700 mb-2">
+              Décrivez votre demande
+            </label>
+            <textarea
+              value={otherDetails}
+              onChange={(e) => setOtherDetails(e.target.value)}
+              placeholder="Écrivez votre demande personnalisée ici..."
+              rows={4}
+              className="w-full border border-gray-300 rounded-xl px-4 py-3 text-gray-800 focus:ring-4 focus:ring-primary/50 focus:outline-none shadow-sm hover:shadow-md transition-all"
+            />
+          </div>
+        )}
 
         {/* Goal */}
         <div>

@@ -98,7 +98,7 @@ export default function Footer() {
 				<div className="w-1/2 sm:w-full xm:w-full transform-gpu hover:-translate-y-1 transition-transform duration-300">
 					<Link href={"/"}>
 						<div className="relative">
-							<img src="https://cdn.builder.io/api/v1/image/assets%2F0420d24dcfb8433a827ecc0dd2ad6661%2F240965cea6b64a5b876ccf45119fb9ce?format=webp&width=160" alt="ICOM TELECOM" className="h-10 w-auto object-contain drop-shadow-lg filter brightness-125 transform-gpu hover:scale-110 transition-transform duration-500" />
+							<img src="https://cdn.builder.io/api/v1/image/assets%2F7ccccf8ecb9046a4b4c4b3ebc6936bea%2F7a3043409fd846babc7af11a9a7e5e51?format=webp&width=200" alt="ICOM TELECOM" className="h-12 w-auto object-contain drop-shadow-lg filter brightness-125 transform-gpu hover:scale-110 transition-transform duration-500" />
 							{/* 3D shine effect on logo */}
 							<div className="absolute inset-0 bg-gradient-to-br from-white/10 to-transparent rounded-full pointer-events-none"></div>
 						</div>

@@ -28,9 +28,9 @@ export default function Navbar() {
 				<div className="w-[50%]">
 					<Link href="/" className="inline-flex items-center gap-2">
 						<img
-							src="https://cdn.builder.io/api/v1/image/assets%2F0420d24dcfb8433a827ecc0dd2ad6661%2F240965cea6b64a5b876ccf45119fb9ce?format=webp&width=200"
+							src="https://cdn.builder.io/api/v1/image/assets%2F7ccccf8ecb9046a4b4c4b3ebc6936bea%2F7a3043409fd846babc7af11a9a7e5e51?format=webp&width=240"
 							alt="ICOM TELECOM"
-							className="h-10 w-auto object-contain"
+							className="h-14 w-auto object-contain"
 						/>
 					</Link>
 				</div>
