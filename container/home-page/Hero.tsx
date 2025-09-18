@@ -35,14 +35,14 @@ export default function Hero() {
 						className="text-5xl md:text-6xl lg:text-7xl font-bold text-white tracking-tight leading-tight"
 					>
 						Empowering Connectivity with <br />
-						<span className="text-blue-400">ICOM Telecom</span>
+						<span className="text-white">ICOM Telecom</span>
 					</motion.h1>
 
 					<motion.p
 						initial={{ opacity: 0, y: 20 }}
 						animate={{ opacity: 1, y: 0 }}
 						transition={{ duration: 1, delay: 0.5 }}
-						className="mt-6 max-w-2xl text-lg text-gray-200"
+						className="mt-6 max-w-2xl text-lg text-white"
 					>
 						Delivering innovative telecom solutions for businesses and individuals.
 						From global connectivity to next-gen communication — we’ve got you
@@ -58,7 +58,7 @@ export default function Hero() {
 					>
 						<Link
 							href="/contact"
-							className="flex items-center gap-2 px-6 py-3 rounded-full bg-blue-600 text-white font-medium shadow-md hover:bg-blue-700 transition"
+							className="flex items-center gap-2 px-6 py-3 rounded-full bg-primary text-white font-medium shadow-md hover:opacity-90 transition"
 						>
 							Start a Project <ArrowUpRight size={20} />
 						</Link>
