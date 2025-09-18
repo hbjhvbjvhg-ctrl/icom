@@ -17,10 +17,10 @@ export default function Team() {
 						<div className="flex justify-between sm:flex-col xm:flex-col gap-[20px]">
 							<div>
 								<Image
-									src={logo}
-									alt="ochi-logo"
-									width={50}
-									height={50}
+									src="https://cdn.builder.io/api/v1/image/assets%2F7ccccf8ecb9046a4b4c4b3ebc6936bea%2F7a3043409fd846babc7af11a9a7e5e51?format=webp&width=64"
+									alt="ICOM TELECOM"
+									width={64}
+									height={64}
 								/>
 							</div>
 							<div>
