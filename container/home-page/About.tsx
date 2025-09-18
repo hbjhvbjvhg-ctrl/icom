@@ -8,6 +8,7 @@ import { Heading, RoundButton } from "@/components";
 
 export default function About() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+  const [hoveredApproach, setHoveredApproach] = useState<number | null>(null);
   const sectionRef = useRef<HTMLElement>(null);
   const [mounted, setMounted] = useState(false);
   const [particles, setParticles] = useState<{
@@ -37,6 +38,24 @@ export default function About() {
     "/about.png",
   ];
 
+  // Approach items with descriptions
+  const approachItems = [
+    {
+      title: "Goal defines it all",
+      description: "What do you want to achieve? Understanding the purpose of your presentation allows us to tailor it to ensure it hits the mark and drives results.",
+      content: "What do you want to achieve? Understanding the purpose of your presentation allows us to tailor it to ensure it hits the mark and drives results."
+    },
+    {
+      title: "Audience is the hero", 
+      description: "Who is it for? What do they want? Why does it matter to them? We need to know your audience well enough to deliver a personalized presentation that they truly care about.",
+      content: "Who is it for? What do they want? Why does it matter to them? We need to know your audience well enough to deliver a personalized presentation that they truly care about."
+    },
+    {
+      title: "Context makes a difference",
+      description: "When do you present? Online or live? At a sales meeting, at a conference, or just sending a cold email? We knit the context together to decide the style of the presentation.",
+      content: "When do you present? Online or live? At a sales meeting, at a conference, or just sending a cold email? We knit the context together to decide the style of the presentation."
+    }
+  ];
   return (
     <section 
       ref={sectionRef}
@@ -162,6 +181,40 @@ export default function About() {
         {/* Text + Button */}
         <div className="flex flex-col gap-[30px] max-w-md">
           <Heading title="Our approach" />
+          
+          {/* Approach Items with Hover Descriptions */}
+          <div className="space-y-4">
+            {approachItems.map((approach, index) => (
+              <div
+                key={index}
+                className="relative group cursor-pointer"
+                onMouseEnter={() => setHoveredApproach(index)}
+                onMouseLeave={() => setHoveredApproach(null)}
+              >
+                <div className="p-4 rounded-xl bg-white/80 backdrop-blur-sm border border-gray-200/60 shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-1">
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2 relative">
+                    {approach.title}
+                    <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary rounded-full transition-all duration-300 group-hover:w-full"></span>
+                  </h3>
+                  
+                  {/* Hover Description */}
+                  <div className={`overflow-hidden transition-all duration-300 ${
+                    hoveredApproach === index ? 'max-h-32 opacity-100' : 'max-h-0 opacity-0'
+                  }`}>
+                    <p className="text-gray-600 text-sm leading-relaxed pt-2 border-t border-gray-200/50">
+                      {approach.description}
+                    </p>
+                  </div>
+                </div>
+                
+                {/* 3D depth indicator */}
+                <div className={`absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-primary/40 to-primary rounded-r-full transition-opacity duration-300 ${
+                  hoveredApproach === index ? 'opacity-100' : 'opacity-0'
+                }`}></div>
+              </div>
+            ))}
+          </div>
+          
           <div className="w-fit relative">
             <div className="absolute -inset-2 bg-primary/20 rounded-full blur-lg opacity-0 transition-opacity duration-500 hover:opacity-100"></div>
             <RoundButton

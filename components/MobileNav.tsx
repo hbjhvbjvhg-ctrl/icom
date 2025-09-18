@@ -12,7 +12,7 @@ export default function MobileNav() {
 		<>
 			<div className="w-full hidden justify-between items-center h-[8vh] padding-x sm:flex xm:flex md:flex">
 				<Link href={"/"}>
-					<img src="https://cdn.builder.io/api/v1/image/assets%2F7ccccf8ecb9046a4b4c4b3ebc6936bea%2F7a3043409fd846babc7af11a9a7e5e51?format=webp&width=200" alt="ICOM TELECOM" className="h-12 w-auto object-contain" />
+					<img src="/Logos/icom-telecom-logo.png" alt="ICOM TELECOM" className="h-14 w-auto object-contain" />
 				</Link>
 				<HiOutlineMenuAlt4
 					onClick={() => setToggle(true)}
@@ -29,7 +29,7 @@ export default function MobileNav() {
 						className="fixed top-0 bottom-0 right-0 z-50 w-full min-h-screen flex justify-end items-end flex-col bg-secondry">
 						<div className="w-full flex justify-between items-center h-[8vh] border-b border-[#f1f1f155] padding-x">
 							<Link href={"/"}>
-								<img src="https://cdn.builder.io/api/v1/image/assets%2F7ccccf8ecb9046a4b4c4b3ebc6936bea%2F7a3043409fd846babc7af11a9a7e5e51?format=webp&width=200" alt="ICOM TELECOM" className="h-12 w-auto object-contain" />
+								<img src="/Logos/icom-telecom-logo.png" alt="ICOM TELECOM" className="h-14 w-auto object-contain" />
 							</Link>
 							<IoMdClose
 								onClick={() => setToggle(false)}
