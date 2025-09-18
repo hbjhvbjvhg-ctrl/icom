@@ -42,7 +42,7 @@ export default function Hero() {
 						initial={{ opacity: 0, y: 20 }}
 						animate={{ opacity: 1, y: 0 }}
 						transition={{ duration: 1, delay: 0.5 }}
-						className="mt-6 max-w-2xl text-lg text-gray-200"
+						className="mt-6 max-w-2xl text-lg text-white"
 					>
 						Delivering innovative telecom solutions for businesses and individuals.
 						From global connectivity to next-gen communication — we’ve got you
