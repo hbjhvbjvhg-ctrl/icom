@@ -35,7 +35,7 @@ export default function Hero() {
 						className="text-5xl md:text-6xl lg:text-7xl font-bold text-white tracking-tight leading-tight"
 					>
 						Empowering Connectivity with <br />
-						<span className="text-primary">ICOM Telecom</span>
+						<span className="text-white">ICOM Telecom</span>
 					</motion.h1>
 
 					<motion.p
