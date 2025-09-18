@@ -1,5 +1,7 @@
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
+import { brand01, brand02, brand03 } from "@/public";
 
 export default function Hero() {
   return (
@@ -45,10 +47,29 @@ export default function Hero() {
           ))}
         </div>
 
+        <div className="flex flex-wrap items-center gap-2 pt-2">
+          {["GDPR", "ITIL 4", "MEF 3.0", "GSMA"]/*.verified standards*/.map((t, i) => (
+            <span key={i} className="px-3 py-1 rounded-full text-xs font-medium bg-white/10 border border-white/20 text-white/90 backdrop-blur-sm">
+              {t}
+            </span>
+          ))}
+        </div>
+
         <div className="pt-4">
           <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-secondry font-medium hover:opacity-90 transition">
             Start a project
           </Link>
+        </div>
+
+        <div className="pt-8">
+          <p className="text-white/70 text-sm font-NeueMontreal mb-3">Trusted by carriers & enterprises</p>
+          <div className="flex items-center gap-8 opacity-90">
+            {[brand01, brand02, brand03].map((logo, i) => (
+              <div key={i} className="h-8 w-auto grayscale invert-[.9] opacity-90">
+                <Image src={logo} alt={`brand-${i}`} className="h-8 w-auto object-contain" />
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
