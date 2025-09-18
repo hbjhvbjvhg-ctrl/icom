@@ -76,17 +76,17 @@ export default function About() {
             for fast-growing tech businesses that need to&nbsp;
             <span className="link-flash cursor-pointer text-primary relative inline-block">
               raise funds
-              <span className="absolute inset-0 bg-blue-100/30 rounded-md -z-10 transform scale-110 opacity-0 transition-opacity duration-300 hover:opacity-100"></span>
+              <span className="absolute inset-0 bg-primary/10 rounded-md -z-10 transform scale-110 opacity-0 transition-opacity duration-300 hover:opacity-100"></span>
             </span>
             , sell products,{" "}
             <span className="link-flash cursor-pointer text-primary relative inline-block">
               explain complex ideas
-              <span className="absolute inset-0 bg-blue-100/30 rounded-md -z-10 transform scale-110 opacity-0 transition-opacity duration-300 hover:opacity-100"></span>
+              <span className="absolute inset-0 bg-primary/10 rounded-md -z-10 transform scale-110 opacity-0 transition-opacity duration-300 hover:opacity-100"></span>
             </span>
             , and{" "}
             <span className="link-flash cursor-pointer text-primary relative inline-block">
               hire great people
-              <span className="absolute inset-0 bg-blue-100/30 rounded-md -z-10 transform scale-110 opacity-0 transition-opacity duration-300 hover:opacity-100"></span>
+              <span className="absolute inset-0 bg-primary/10 rounded-md -z-10 transform scale-110 opacity-0 transition-opacity duration-300 hover:opacity-100"></span>
             </span>
             .
           </h2>
