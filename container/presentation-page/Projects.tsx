@@ -1,12 +1,13 @@
 "use client";
 import { useRef } from "react";
 import { ProjectCard, Tags } from "@/components";
+import { project1, project2, project3, project4, project5, project6 } from "@/public";
 
 const telecomProjects = [
   {
     id: 1,
     title: "Fiber Network Modernization",
-    src: require("@/public/project1.webp").default,
+    src: project1,
     href: "/case/",
     links: [
       { id: 1, title: "FTTH", href: "/services" },
