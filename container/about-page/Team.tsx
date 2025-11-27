@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Team1, logo } from "@/public";
+import { Team1 } from "@/public";
 import { Marquee } from "@/components";
 
 export default function Team() {
@@ -17,10 +17,11 @@ export default function Team() {
 						<div className="flex justify-between sm:flex-col xm:flex-col gap-[20px]">
 							<div>
 								<Image
-									src={logo}
-									alt="ochi-logo"
-									width={50}
-									height={50}
+									src="/Logos/icom-telecom-logo.png"
+									alt="ICOM TELECOM"
+									width={80}
+									height={80}
+									className="w-20 h-auto object-contain"
 								/>
 							</div>
 							<div>
